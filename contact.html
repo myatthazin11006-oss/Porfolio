@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myat Thazin Phyu | Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="./node_modules/animate.css/animate.min.css">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+        url("./first/img4.jpg") center/cover no-repeat;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    /* SECTION */
+    section {
+      padding: 80px 0;
+    }
+
+    /* SKILLS */
+    .skill-box {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    /* PROJECTS */
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    /* FOOTER */
+    footer a {
+      color: white;
+      margin: 0 10px;
+      font-size: 1.3rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Portfolio</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="animate__animated animate__fadeIn">
+    <h1>Hi, I'm Myat Thazin Phyu</h1>
+    
+    <a href="#projects" class="btn btn-warning me-2">View Work</a>
+    <a href="#contact" class="btn btn-outline-light">Hire Me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container text-center">
+    <h2 class="mb-4">About Me</h2>
+    <p class="mb-4">
+      I am a passionate web developer who loves building clean and responsive websites.
+    </p>
+    <img src="./first/thazin.jpg" class="rounded-circle img-fluid" width="200">
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">My Skills</h2>
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="skill-box text-center">
+          <i class="bi bi-filetype-html fs-1 text-danger"></i>
+          <h5 class="mt-2">HTML</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="skill-box text-center">
+          <i class="bi bi-filetype-css fs-1 text-primary"></i>
+          <h5 class="mt-2">CSS</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="skill-box text-center">
+          <i class="bi bi-filetype-js fs-1 text-warning"></i>
+          <h5 class="mt-2">JavaScript</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="skill-box text-center">
+          <i class="bi bi-filetype-php fs-1 text-secondary"></i>
+          <h5 class="mt-2">PHP</h5>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <h2 class="text-center mb-5">Projects</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="./first/img1.png" class="card-img-top">
+          <div class="card-body">
+            <h5>Project One</h5>
+            <p>Responsive website using Bootstrap.</p>
+            <a href="./flowers/home.html" class="btn btn-primary btn-sm">view</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="./first/img2.png" class="card-img-top">
+          <div class="card-body">
+            <h5>Project Two</h5>
+            <p>Portfolio website design.</p>
+            <a href="./contact.html" class="btn btn-primary btn-sm">view</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="./first/img3.png" class="card-img-top">
+          <div class="card-body">
+            <h5>Project Three</h5>
+            <p>Simple CRUD application.</p>
+            <a href="#" class="btn btn-primary btn-sm">view</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Me</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <input type="text" class="form-control mb-3" placeholder="Your Name">
+          <input type="email" class="form-control mb-3" placeholder="Your Email">
+          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+          <button class="btn btn-dark w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-center text-light p-4">
+  <p>© 2026 Myat Thazin Phyu</p>
+  <div>
+    <a href="#"><i class="bi bi-github"></i></a>
+    <a href="#"><i class="bi bi-linkedin"></i></a>
+    <a href="#"><i class="bi bi-facebook"></i></a>
+  </div>
+</footer>
+
+<script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

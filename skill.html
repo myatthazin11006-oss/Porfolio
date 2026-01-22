@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="./node_modules/animate.css/animate.min.css">
+
+  <style>
+    body {
+      padding-top: 70px;
+    }
+    .hero-image {
+      background-image: url("./first/img1.png");
+      height: 80vh;
+      background-position: center;
+      background-size: cover;
+      position: relative;
+    }
+    .hero-text {
+      text-align: center;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <span class="text-warning">Portfolio</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="skill.html">Skill</a></li>
+        <li class="nav-item"><a class="nav-link" href="project.html">Project</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Intro -->
+<h4 class="text-center animate__animated animate__rubberBand mt-4">
+  Hi, I am Myat Thazin Phyu
+</h4>
+
+<!-- Hero Section -->
+<div class="hero-image">
+  <div class="hero-text">
+    <h1>gvgcyg</h1>
+    <p>cdh</p>
+    <button class="btn btn-warning">Hire Me</button>
+  </div>
+</div>
+
+
+<!-- About -->
+<div class="container my-5 text-center">
+  <h4>About Me</h4>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  <img src="./first/img1.png" class="rounded img-fluid" width="300" alt="About me">
+</div>
+
+<!-- Skills -->
+<div class="container my-5">
+  <h2 class="text-center mb-4">My Skills</h2>
+
+  <p>HTML</p>
+  <div class="progress mb-3">
+    <div class="progress-bar bg-success" style="width:70%">70%</div>
+  </div>
+
+  <p>CSS</p>
+  <div class="progress mb-3">
+    <div class="progress-bar bg-info" style="width:80%">80%</div>
+  </div>
+
+  <p>JavaScript</p>
+  <div class="progress mb-3">
+    <div class="progress-bar bg-warning" style="width:65%">65%</div>
+  </div>
+
+  <p>PHP</p>
+  <div class="progress mb-3">
+    <div class="progress-bar bg-danger" style="width:60%">60%</div>
+  </div>
+</div>
+
+
+
+<!-- projects -->
+
+
+<div class="container my-5">
+   <h4  class="text-center mb-4">Projects</h4>
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./first/img1.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Project One</h5>
+          <p class="card-text">This is my first project.</p>
+          <a href="#" class="btn btn-primary">View</a>
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./first/img2.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Project Two</h5>
+          <p class="card-text">This is my second project.</p>
+          <a href="#" class="btn btn-primary">View</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="./first/img3.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Project Three</h5>
+          <p class="card-text">This is my third project.</p>
+          <a href="#" class="btn btn-primary">View</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- projects -->
+
+
+<!-- Contact -->
+<div class="container my-5">
+  <h2 class="text-center">Contact</h2>
+  <form>
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" class="form-control" placeholder="Enter email">
+    </div>
+
+    <div class="mb-3">
+      <label>Password</label>
+      <input type="password" class="form-control" placeholder="Enter password">
+    </div>
+
+    <div class="form-check mb-3">
+      <input class="form-check-input" type="checkbox">
+      <label class="form-check-label">Remember me</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+</div>
+
+<!-- contact -->
+
+<!-- Footer -->
+<footer class="bg-dark text-light text-center p-4">
+  <p>&copy; 2026 Myat Thazin Phyu | Portfolio</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
